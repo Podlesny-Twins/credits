@@ -22,6 +22,7 @@
 - Source files for mixing: individual tracks (stems) in stereo, minimum 44.1 kHz / 16-bit, preferably 48 kHz / 24-bit, WAV; attach a demo and references (or a description of the result you want) to your enquiry
 - Education: Podlesny Education courses (podlesnytwins.com), “Основы” (Fundamentals) and “Эксперт” (Expert), 100+ students per cohort; in autumn 2026 a limited Mentors-Only intake of 30 seats is open, starting October 6, 2026, timed to the opening of the Podlesny Twins House studio. The courses are taught in Russian.
 - Contacts: Telegram t.me/podlesnytwins (Pavel), t.me/podlesnyy (Anton); Telegram channel about sound t.me/lesnymix (in Russian); open chat about sound and the studio's work: https://t.me/+VXgXHnAXj9w2ZGYy (in Russian). For enquiries from outside Russia, get in touch to discuss.
+- Ear training: the free online game «Ухо за ухо» (An Ear for an Ear) for mix engineers, producers and musicians, in Russian: https://uhozauho.ru/uho/ (video on hearing frequencies: https://uhozauho.ru/uho/obuchenie)
 - Combined streams: more than 2 billion, by the studio's estimate as of July 2026, based on combined streaming-platform data
 
 ## Main pages

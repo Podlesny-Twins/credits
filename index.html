@@ -58,6 +58,8 @@
 .pf .navlinks .pflink{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
 .pf .navlinks .pflink .ar{display:none}
 .pf .navlinks .pflink+.pflink{border-left:1px solid rgba(255,255,255,.2);padding-left:14px}
+.pf .navlinks{flex-wrap:wrap}
+.pf .navlinks .pflink{white-space:nowrap}
 .pf .pfworks{display:inline-flex;color:#fa3d0f;white-space:nowrap}
 .pf .pfworks:hover{color:#fa3d0f}
 /* language switcher: same type as the nav links; hit area via ::after so the header row keeps its height */
@@ -150,6 +152,7 @@
 .pf .pfactions{flex-direction:column;align-items:center;gap:22px}
 .pf .pfmenu{min-width:0;width:max-content;max-width:calc(100vw - 32px)}
 }
+@media (max-width:450px){.pf .navlinks{gap:8px}.pf .navlinks .pflink{font-size:11px;letter-spacing:.03em}.pf .navlinks .pflink+.pflink{padding-left:8px}}
 
 .pf .seo-intro{font-size:15px;line-height:1.6;color:#b3aaaa;max-width:640px;margin:2px 0 30px}
 .pf .tile.album .meta{background:linear-gradient(transparent,rgba(0,0,0,.92))}
@@ -275,6 +278,7 @@ html.story-open{overflow:hidden}
     <nav class="navlinks">
       <a class="pflink pfworks" href="https://credits.podlesnytwins.com" aria-current="page">&#1053;&#1072;&#1096;&#1080; &#1088;&#1072;&#1073;&#1086;&#1090;&#1099;</a>
       <a class="pflink pfblog" href="https://credits.podlesnytwins.com/blog/">&#1041;&#1083;&#1086;&#1075;</a>
+      <a class="pflink" href="https://uhozauho.ru/uho/">Ухо за ухо <span class="ar">&#8594;</span></a>
       <a class="pflink" href="https://podlesnytwins.com">&#1050;&#1091;&#1088;&#1089; <span class="ar">&#8594;</span></a>
       <a class="pflink pflang" href="https://credits.podlesnytwins.com/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
     </nav>

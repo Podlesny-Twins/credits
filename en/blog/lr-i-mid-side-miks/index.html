@@ -60,6 +60,9 @@ a{color:inherit;text-decoration:none}
 .pflink:hover .ar{transform:translateX(3px)}
 .pflink+.pflink{border-left:1px solid rgba(255,255,255,.2);padding-left:14px}
 .navlinks .ar{display:none}
+.navlinks{flex-wrap:wrap}
+.navlinks .pflink{white-space:nowrap}
+@media (max-width:450px){.navlinks{gap:8px}.navlinks .pflink{letter-spacing:.04em}.navlinks .pflink+.pflink{padding-left:8px}}
 .pflink:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .pflang{color:var(--mut)}
 .pflang:hover,.pflang:focus-visible{color:var(--red)}
@@ -278,6 +281,7 @@ details summary:focus-visible{outline:2px solid var(--red);outline-offset:4px}
     <nav class="navlinks">
       <a class="pflink" href="https://credits.podlesnytwins.com/en/">Portfolio</a>
       <a class="pflink" href="https://credits.podlesnytwins.com/en/blog/" aria-current="page">Blog</a>
+      <a class="pflink" href="https://uhozauho.ru/uho/">An Ear for an Ear <span class="ar">→</span></a>
       <a class="pflink" href="https://podlesnytwins.com">Course <span class="ar">→</span></a>
       <a class="pflink pflang" href="https://credits.podlesnytwins.com/blog/lr-i-mid-side-miks/" hreflang="ru" lang="ru" aria-label="Переключить на русский">RU</a>
     </nav>
