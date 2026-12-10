@@ -1,73 +1,77 @@
 @font-face {
-  font-family: Literal;
-  src: url("/studio/literal-bold.woff") format("woff");
+  font-family: Oswald;
+  src: url("/studio/oswald.ttf") format("truetype");
+  font-weight: 200 700;
   font-display: swap;
-  font-weight: 700;
 }
 :root {
-  --paper: #f5f2eb;
-  --ink: #211e1a;
-  --muted: #565047;
-  --gutter: clamp(18px, 4vw, 64px);
-  --width: 1496px;
-  color: var(--ink);
-  background: var(--paper);
-  font: 16px/1.5 "Helvetica Neue", Arial, sans-serif;
+  --night: #201920;
+  --milk: #f0e9e9;
+  --pale: #ccbfc7;
+  --line: #61535c;
+  --rim: clamp(18px, 3.2vw, 52px);
+  --page: 1580px;
+  color: var(--milk);
+  background: var(--night);
+  font: 16px/1.48 "Helvetica Neue", Arial, sans-serif;
 }
 * {box-sizing: border-box}
 body, figure, h1, h2, p {margin: 0}
 a {color: inherit; text-underline-offset: .25em}
 a:hover {text-decoration: underline}
-:focus-visible {outline: 3px solid #d96831; outline-offset: 3px}
-::selection {background: #f2b081; color: var(--ink)}
-nav, .mast, .gallery, .thanks, .feature, footer {
-  max-width: var(--width);
-  margin-inline: auto;
-  padding-inline: var(--gutter);
-}
-nav, .links, .actions {display: flex; align-items: center}
-nav {justify-content: space-between; gap: 12px; min-height: 64px}
+:focus-visible {outline: 3px solid #ffbc86; outline-offset: 3px}
+::selection {background: #e4c4a6; color: var(--night)}
+nav, main, footer {max-width: var(--page); margin-inline: auto; padding-inline: var(--rim)}
+nav, .links, .legend, .actions {display: flex; align-items: center}
+nav {justify-content: space-between; gap: 12px; min-height: 68px}
 nav a {text-decoration: none; display: inline-flex; align-items: center; min-height: 44px}
-.brand {font: 700 19px/1 Literal, Arial, sans-serif}
-.links {gap: clamp(10px, 2vw, 32px); font-size: .9rem}
-.links [aria-current] {text-decoration: underline; text-decoration-color: #b24622; text-underline-offset: .42em}
-.mast {display: grid; grid-template-columns: 2.25fr 1fr; align-items: end; gap: 4%; padding-block: clamp(28px, 4.3vw, 72px) 28px}
-h1, h2 {font-family: Literal, Arial, sans-serif; font-weight: 700; line-height: .96; letter-spacing: -.035em}
-h1 {font-size: clamp(44px, 6.9vw, 96px)}
-h1 span {color: #98411f}
-.mast p {font-size: clamp(16px, 1.4vw, 21px); max-width: 26ch; line-height: 1.3}
-.gallery {display: grid; grid-template-columns: 1.95fr 1fr; grid-template-rows: 1fr 1fr; gap: clamp(8px, 1vw, 16px)}
-.room {grid-row: span 2}
-.gallery img {display: block; width: 100%; object-fit: cover}
-.room img {height: 100%; min-height: 0}
-.gallery figure {display: flex; flex-direction: column; min-width: 0}
-figure img {aspect-ratio: 2.05; height: auto}
-figcaption {font-size: .88rem; color: var(--muted); padding-top: 5px}
-.thanks {font-size: 1rem; color: var(--muted); margin-block: 18px clamp(36px, 4vw, 64px); text-wrap: pretty}
-.film, footer {background: #211e1a; color: var(--paper)}
-.feature {display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 5%; padding-block: clamp(36px, 6vw, 90px)}
+.brand {font-weight: 700; font-size: 1.05rem}
+.links {gap: clamp(12px, 2vw, 28px); font-size: .92rem}
+.links [aria-current] {text-decoration: underline; text-underline-offset: .4em}
+.spread {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: clamp(26px, 4vw, 68px); border-block: 1px solid var(--line); padding-block: clamp(22px, 2.6vw, 44px)}
+.jacket {display: flex; flex-direction: column; justify-content: space-between; gap: 30px}
+h1, h2 {font-family: Oswald, "Arial Narrow", sans-serif; font-weight: 500}
+h1 {text-transform: uppercase; font-size: clamp(58px, 6.7vw, 105px); letter-spacing: -.038em; line-height: .96}
+.liner {max-width: 32ch}
+.liner p {font-size: clamp(17px, 1.38vw, 21px); line-height: 1.38}
+.liner .ack {margin-top: 20px; font-size: .94rem; line-height: 1.48; color: var(--pale)}
+.frames {display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none}
+.frames::-webkit-scrollbar {display: none}
+.frame {flex: 0 0 100%; scroll-snap-align: start}
+.frame img {width: 100%; height: auto; aspect-ratio: 1.65; object-fit: cover; display: block}
+.legend {justify-content: space-between; gap: 14px; padding-block: 9px 13px; font-size: .94rem}
+.count {color: var(--pale); font-variant-numeric: tabular-nums}
+.thumbs {display: flex; gap: 7px}
+.thumbs a {display: block; width: clamp(52px, 6vw, 90px); padding-bottom: 5px; border-bottom: 2px solid transparent}
+.thumbs a[aria-current] {border-color: var(--milk)}
+.thumbs img {display: block; width: 100%; height: auto}
+.film {max-width: 1140px; margin: clamp(48px, 7vw, 100px) auto}
+.film-head {display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 16px 36px; margin-bottom: 24px}
+h2 {font-size: clamp(36px, 4.65vw, 70px); letter-spacing: -.024em; line-height: 1.1}
+.film-head p {font-size: .99rem; color: var(--pale)}
 .screen {position: relative}
-video {display: block; width: 100%; height: auto; aspect-ratio: 16/9}
-.motion {position: absolute; bottom: 10px; left: 10px; min-height: 44px; padding: 0 15px; border: 1px solid #9a9188; color: white; background: #211e1a; font: inherit; cursor: pointer}
-h2 {font-size: clamp(32px, 3.9vw, 60px); line-height: 1.04}
-.copy p {max-width: 45ch; margin-top: 18px; font-size: 1.06rem}
-.actions {gap: 16px 24px; flex-wrap: wrap; margin-top: 20px}
-.actions a {min-height: 44px; display: inline-flex; align-items: center}
-.play {text-decoration: none; background: var(--paper); color: var(--ink); padding: 9px 16px; font-weight: 600}
-footer {max-width: none; padding-block: 22px; border-top: 1px solid #514b43}
-@media (max-width: 760px) {
-  nav {min-height: 50px}
-  .mast {grid-template-columns: 1fr; gap: 14px; padding-block: 24px}
-  .mast p {max-width: 38ch}
-  h1 {font-size: clamp(42px, 10vw, 72px)}
-  .gallery {grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; row-gap: 12px}
-  .room {grid-column: 1/-1; grid-row: auto}
-  .room img {aspect-ratio: 1.4; height: auto}
-  figure img {aspect-ratio: 1.45}
-  .feature {grid-template-columns: 1fr; gap: 22px}
-  .thanks {margin-top: 16px}
+video {width: 100%; height: auto; display: block}
+.motion {position: absolute; bottom: 12px; left: 12px; min-height: 44px; padding: 8px 16px; color: white; background: #241e24; border: 1px solid #a7989f; cursor: pointer; font: inherit}
+.actions {flex-wrap: wrap; gap: 8px 28px; margin-top: 8px}
+.actions a, footer a {display: inline-flex; align-items: center; min-height: 44px}
+.play {font-weight: 700}
+footer {padding-block: 16px 26px; border-top: 1px solid var(--line); color: var(--pale)}
+@media(max-width:740px) {
+  nav {min-height: 54px}
+  .spread {display: flex; flex-direction: column; gap: 19px; padding-block: 24px}
+  .jacket {display: contents}
+  h1 {font-size: clamp(45px, 11vw, 80px); line-height: 1.04}
+  h1 br {display: none}
+  h1 br::after {content: " "}
+  .album {order: 1}
+  .liner {order: 2; max-width: 50ch}
+  .liner .ack {margin-top: 8px}
+  .frame img {aspect-ratio: 1.5}
+  .thumbs a {width: min(17%, 82px); min-height: 44px}
+  .film-head {display: grid}
+  .film {margin-block: 40px}
 }
-@media (max-width: 380px) {
-  .links {font-size: .8rem}
-  .brand {font-size: 16px}
+@media(max-width:380px) {
+  .links {font-size: .82rem}
+  .brand {font-size: .94rem}
 }
