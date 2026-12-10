@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="en" href="https://credits.podlesnytwins.com/en/studio/">
   <meta property="og:image" content="https://credits.podlesnytwins.com/studio/console.webp">
   <link rel="icon" href="/favicon.png">
-  <link rel="stylesheet" href="/studio/house.css?v=interior">
+  <link rel="stylesheet" href="/studio/house.css?v=portraits">
 </head>
 <body>
   <nav aria-label="Navigation">
@@ -22,21 +22,27 @@
       <h1>Podlesny Twins House</h1>
       <p>The recording studio of Pavel and Anton Podlesny</p>
     </header>
-    <figure class="opening"><img src="/studio/console.webp" srcset="/studio/console-small.webp 768w, /studio/console.webp 1920w" sizes="(min-width:1600px) 1520px, 96vw" width="1920" height="1280" alt="The mixing desk between two pairs of studio monitors" fetchpriority="high"></figure>
+    <figure class="opening"><a class="enlarge" href="/studio/console.webp" data-portrait="/studio/room-vertical.webp" aria-label="Enlarge — Studio workspace"><picture><source media="(max-width:640px)" srcset="/studio/room-vertical-small.webp 768w, /studio/room-vertical.webp 1100w" sizes="95vw"><img src="/studio/console.webp" srcset="/studio/console-small.webp 768w, /studio/console.webp 1920w" sizes="(min-width:1600px) 1520px, 96vw" width="1920" height="1280" alt="Studio workspace" fetchpriority="high"></picture></a></figure>
     <div class="interior">
-      <figure class="keys"><img src="/studio/keys.webp" srcset="/studio/keys-small.webp 768w, /studio/keys.webp 1600w" sizes="(max-width:640px) 65vw, 30vw" width="1600" height="2400" alt="The keyboard below a wooden acoustic diffuser" loading="lazy"><figcaption>Keys</figcaption></figure>
-      <figure class="room"><img src="/studio/room.webp" srcset="/studio/room-small.webp 768w, /studio/room.webp 1920w" sizes="(max-width:640px) 94vw, 56vw" width="1920" height="1280" alt="The recording microphones, mixing desk and sofa" loading="lazy"><figcaption>The recording and mixing room</figcaption></figure>
+      <figure class="keys"><a class="enlarge" href="/studio/keys.webp" aria-label="Enlarge — The keyboard below a wooden acoustic diffuser"><img src="/studio/keys.webp" srcset="/studio/keys-small.webp 768w, /studio/keys.webp 1600w" sizes="(max-width:640px) 65vw, 30vw" width="1600" height="2400" alt="The keyboard below a wooden acoustic diffuser" loading="lazy"></a><figcaption>Keys</figcaption></figure>
+      <figure class="room"><a class="enlarge" href="/studio/room.webp" aria-label="Enlarge — The recording microphones, mixing desk and sofa"><img src="/studio/room.webp" srcset="/studio/room-small.webp 768w, /studio/room.webp 1920w" sizes="(max-width:640px) 94vw, 56vw" width="1920" height="1280" alt="The recording microphones, mixing desk and sofa" loading="lazy"></a><figcaption>The recording and mixing room</figcaption></figure>
     </div>
     <div class="equipment">
-      <figure class=""><img src="/studio/rack.webp" srcset="/studio/rack-small.webp 768w, /studio/rack.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="VU meters on the analog rack units" loading="lazy"><figcaption>Analog processing</figcaption></figure>
-      <figure class=""><img src="/studio/microphones.webp" srcset="/studio/microphones-small.webp 768w, /studio/microphones.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="Two studio microphones with pop filters" loading="lazy"><figcaption>Vocal microphones</figcaption></figure>
+      <figure class=""><a class="enlarge" href="/studio/rack.webp" aria-label="Enlarge — VU meters on the analog rack units"><img src="/studio/rack.webp" srcset="/studio/rack-small.webp 768w, /studio/rack.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="VU meters on the analog rack units" loading="lazy"></a><figcaption>Analog processing</figcaption></figure>
+      <figure class=""><a class="enlarge" href="/studio/microphones.webp" aria-label="Enlarge — Two studio microphones with pop filters"><img src="/studio/microphones.webp" srcset="/studio/microphones-small.webp 768w, /studio/microphones.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="Two studio microphones with pop filters" loading="lazy"></a><figcaption>Vocal microphones</figcaption></figure>
     </div>
     <section class="people">
       <div><h2>Pavel and Anton Podlesny</h2>
       <p>This is where we record, mix and master music. Our thanks to Anton Sokolov, Yuri Burma and the whole team who brought the studio to life.</p>
       <a href="/en/">Listen to our work</a></div>
-      <img src="/studio/session.webp" srcset="/studio/session-small.webp 768w, /studio/session.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="Pavel and Anton working together in the studio" loading="lazy">
+      <a class="enlarge" href="/studio/twins.webp" aria-label="Enlarge — Portrait of Pavel and Anton together in the studio"><img src="/studio/twins.webp" srcset="/studio/twins-small.webp 768w, /studio/twins.webp 1920w" sizes="(max-width:640px) 94vw, 46vw" width="1920" height="1280" alt="Portrait of Pavel and Anton together in the studio" loading="lazy"></a>
     </section>
   </main>
+  <dialog class="viewer" aria-label="Photo viewer">
+    <div class="viewer-bar"><span class="viewer-status" aria-live="polite"></span><button class="dismiss" autofocus>Close</button></div>
+    <div class="viewer-stage"></div>
+    <div class="viewer-controls"><button class="back">Previous</button><button class="forward">Next</button></div>
+  </dialog>
+  <script src="/studio/viewer.js" defer></script>
 </body>
 </html>
