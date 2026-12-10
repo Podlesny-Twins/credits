@@ -226,7 +226,7 @@ def load_tracks() -> list[dict]:
 # in one pass with no bootstrap order.
 EMIT_EN = True  # Phase 2: /en/ mirror is live (build_en.py)
 EN_DIR = ROOT / "en"
-EN_STATIC = {"", "track/", "faq/", "tier/", "blog/"}
+EN_STATIC = {"", "track/", "faq/", "tier/", "blog/", "studio/"}
 
 
 def en_exists(rel: str) -> bool:
@@ -624,6 +624,9 @@ def render_page(tr: dict, lastmod: str = "") -> str:
     note_html = "".join(
         f'\n  <p class="note">{linkify(p)}</p>' for p in story_paragraphs
     )
+
+    if tr["slug"] == "haski-bozhya-korovka":
+        note_html += '<p><a href="/studio/">Podlesny Twins House</a></p>'
 
     artist_primary = primary_of(tr["artist"])
     artist_anchor = f"{SITE}/track/#{slugify(artist_primary) or 'artist'}"
@@ -1458,6 +1461,7 @@ def write_sitemap(tracks: list[dict], dates: dict) -> None:
         # /faq/ is hand-written (not generated from tracks) — its lastmod must reflect
         # when the FAQ text actually changed, not every rebuild. Bump FAQ_LASTMOD by hand.
         *_sitemap_url("faq/", FAQ_LASTMOD, "monthly", "0.8"),
+        *_sitemap_url("studio/", "2026-12-10", "monthly", "0.8"),
         *_sitemap_url("tier/", TIER_LASTMOD, "monthly", "0.8"),
     ]
     # /blog/ is rendered by build_blog.py from blog-src/*.md; its manifest carries
