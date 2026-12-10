@@ -12,21 +12,25 @@
  "ROLE_WORD": {
   "mix": {"ru": "Сведение", "en": "Mixing"},
   "mm": {"ru": "Сведение и мастеринг", "en": "Mixing and mastering"},
+  "stem": {"ru": "Стем-мастеринг", "en": "Stem mastering"},
   "master": {"ru": "Мастеринг", "en": "Mastering"}
  },
  "ROLE_VERB": {
   "mix": {"ru": "Кто свёл", "en": "Who mixed"},
   "mm": {"ru": "Кто свёл", "en": "Who mixed"},
+  "stem": {"ru": "Кто мастерил", "en": "Who mastered"},
   "master": {"ru": "Кто мастерил", "en": "Who mastered"}
  },
  "ROLE_NAME_LD": {
   "mix": {"ru": "сведение (mixing engineer)", "en": "mixing engineer"},
   "mm": {"ru": "сведение и мастеринг (mixing & mastering engineer)", "en": "mixing & mastering engineer"},
+  "stem": {"ru": "стем-мастеринг (stem mastering engineer)", "en": "stem mastering engineer"},
   "master": {"ru": "мастеринг (mastering engineer)", "en": "mastering engineer"}
  },
  "ROLE_ALT": {
   "mix": {"ru": "сведение Podlesny Twins", "en": "mixed by Podlesny Twins"},
   "mm": {"ru": "сведение и мастеринг Podlesny Twins", "en": "mixed and mastered by Podlesny Twins"},
+  "stem": {"ru": "стем-мастеринг Podlesny Twins", "en": "stem mastered by Podlesny Twins"},
   "master": {"ru": "мастеринг Podlesny Twins", "en": "mastered by Podlesny Twins"}
  },
  "MIXED_ALT": {"ru": "обложка релиза", "en": "release cover"},

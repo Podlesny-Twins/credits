@@ -80,19 +80,19 @@ GA_TAG = (
     '</script>'
 )
 
-ROLE_WORD = {"mm": "Сведение и мастеринг", "mix": "Сведение", "master": "Мастеринг"}
-ROLE_VERB = {"mm": "Кто свёл", "mix": "Кто свёл", "master": "Кто мастерил"}
+ROLE_WORD = {"mm": "Сведение и мастеринг", "mix": "Сведение", "stem": "Стем-мастеринг", "master": "Мастеринг"}
+ROLE_VERB = {"mm": "Кто свёл", "mix": "Кто свёл", "stem": "Кто мастерил", "master": "Кто мастерил"}
 # schema.org Role.roleName on the home-page graph — bilingual, one per role
 ROLE_NAME_LD = {
     "mm": "сведение и мастеринг (mixing & mastering engineer)",
     "mix": "сведение (mixing engineer)",
-    "master": "мастеринг (mastering engineer)",
+    "stem": "стем-мастеринг (stem mastering engineer)", "master": "мастеринг (mastering engineer)",
 }
 # tail of every cover <img alt> on the home page
 ROLE_ALT = {
     "mm": "сведение и мастеринг Podlesny Twins",
     "mix": "сведение Podlesny Twins",
-    "master": "мастеринг Podlesny Twins",
+    "stem": "стем-мастеринг Podlesny Twins", "master": "мастеринг Podlesny Twins",
 }
 # album whose tracks carry different roles: name the release, claim no role
 MIXED_ALT = "обложка релиза"
